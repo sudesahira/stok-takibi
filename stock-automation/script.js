@@ -88,13 +88,13 @@ const ProductManager = (() => {
     return new Manager();
 })();
 
-const tasimaCategorisi = ProductManager.getProductsByCategory('tasima');  
-const siviCategorisi = ProductManager.getProductsByCategory('sivi');     
-console.log("📦 Taşıma Kolileri:", tasimaCategorisi);
-console.log("💧 Sıvı Taşıma Kolileri:", siviCategorisi);
 (async () => {
     await ProductManager.initializeProducts();
     console.log("✅ Tüm veriler yüklendi!");
+    const tasimaCategorisi = ProductManager.getProductsByCategory('tasima');  
+    const siviCategorisi = ProductManager.getProductsByCategory('sivi');     
+    console.log("📦 Taşıma Kolileri:", tasimaCategorisi);
+    console.log("💧 Sıvı Taşıma Kolileri:", siviCategorisi);
 })();
 const categoryList = async (vote) => {
     const area = document.getElementById("display-area");
